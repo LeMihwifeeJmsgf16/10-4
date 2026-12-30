@@ -1,52 +1,39 @@
-• HTML
-‹nav id="myTopnav">
-‹a href="#" class="active"><i class="fa-solid fa-house-user
-fa-fw"'></i>Home</a>
-sa href="#"><i class="fa-solid fa-thumbs-up fa-fw"></i>Aboutく/a>
-<a href="'#"><i class=" fa-solid fa-bag-shopping fa-fw"></1>Product</a><ahref="'#"><i class="fa-solid fa-map-Location-dot fa-fw">
-‹/i>Contact</a>
 
-<！-一點擊這個連結實際上就只會執行navFunction-->
-Ka href="javascript:void（o）；" class="icon"
-onclick="navFunction(>">‹i class="fa fa-bars"></i>‹/a>
-</nav>
-Kscript src="jslnav.js"></script>
-CSS
-／導覽列設定/
-nav 1
-display: flex;
-overflow: hidden; background-color: #089a45;
-子
-nav a｛／導覽列超連結設定/
-float: left;
-display: block;
-color: whitesmoke; padding: 14px 16px; text-decoration: none;
-text-align: center; font-size: 17px;
-子
-nav a:hover ｛／導覽列滑鼠移過超連結設定／
-background-color: #ddd; color: #089a45;
-子
-nav a.active {
-background-color: #04aa6d; color: white;
-子
-nav .icon i display: none;
-子
-／導覽列媒體查詢設定/
-@media screen and (max-width: 600px) {
-nav a: not (: first-child) {display: none;s
-nav a. icon {
-float: right;
-display: block;
-FU
-了
-子
-@media screen and (max-width: 600px) f nav. responsive {position: relative;}
-nav.responsive .icon {
-position: absolute;
-right: O;
-top: 0;
-10.20
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>可愛貓咪介紹</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-nav. responsive a {
-float: none;
-display: block; text-align: left;
+    <h1>🐱 Cat World 貓咪世界</h1>
+
+    <nav id="myTopnav">
+        <a href="#" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#product">Product</a>
+        <a href="#contact">Contact</a>
+
+        <a href="javascript:void(0);" class="icon"
+           onclick="navFunction()">☰</a>
+    </nav>
+
+    <div class="container">
+        <h2>歡迎來到貓咪世界！</h2>
+
+        <img src="cat.jpg" alt="可愛的貓咪">
+
+        <p>貓咪是一種可愛又有個性的動物。</p>
+        <p>牠們喜歡睡覺、玩耍，也喜歡探索新事物。</p>
+
+        <h2>現在時間</h2>
+        <div id="clock">載入中...</div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
